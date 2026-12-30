@@ -1,0 +1,12 @@
+[mod]
+name="h- Stuff: GLOW"
+id="hneg_glow"
+version="1.2.0"
+priority=50
+author="h-"
+
+[dependencies]
+optional=["doinkoink-mcm"]
+
+[autoload]
+hneg_glow="res://hneg_glow/Main.gd"
